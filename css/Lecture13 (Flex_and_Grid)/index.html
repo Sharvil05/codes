@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Flex and Grid</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+
+
+        .box{
+            margin: 10px;
+            padding: 20px;
+            background-color: red;
+            /* height: 100px;
+            width: 100px; */
+
+            height: 100px;
+            width: 100px;
+            
+        }
+
+        .container{
+
+
+           /* display: inline-block;               Dont give height for inline and inline-block */
+
+           
+            background-color: rgb(175, 136, 136);
+            height: 100vh;
+            display: flex;
+            /* flex-direction: column; */
+
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+          
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="box">BOX1</div>
+        <div class="box">BOX2</div>
+        <div class="box">BOX3</div>
+        <div class="box">BOX4</div>
+    </div>
+</body>
+
+</html>
