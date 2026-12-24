@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Popular Destinations</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: #0b1220;
+        }
+
+        .container {
+            min-height: 100vh;
+            background-color: #0b1220;
+            padding: 30px 5%;
+        }
+
+
+        .information {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .information p {
+            margin: 0;
+        }
+
+        .info1 {
+            color: #22c55e;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .info2 {
+            color: #f8fafc;
+            font-size: 23px;
+            font-weight: 700;
+            line-height: 1.5;
+        }
+
+        .info3 {
+            color: #94a3b8;
+            font-size: 11px;
+            font-weight: 400;
+        }
+
+        .view-button {
+            width: 143px;
+            height: 33px;
+            border: 1px solid #22c55e;
+            border-radius: 6px;
+            background-color: transparent;
+            color: #22c55e;
+            font-family: "Poppins", sans-serif;
+            font-size: 10px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+
+        .categories {
+            display: flex;
+            gap: 9px;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+
+        .category {
+            padding: 7px 16px;
+            border: 1px solid #29364a;
+            border-radius: 6px;
+            background-color: #192437;
+            color: #cbd5e1;
+            font-family: "Poppins", sans-serif;
+            font-size: 10px;
+            cursor: pointer;
+        }
+
+        .active {
+            background-color: #16a34a;
+            border-color: #16a34a;
+            color: white;
+        }
+
+
+        .destination-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+
+        .card {
+            background-color: #162235;
+            border: 1px solid #29364a;
+            border-radius: 9px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 110px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 10px 12px;
+        }
+
+        .card-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-heading h3 {
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .rating {
+            color: white;
+            font-size: 10px;
+        }
+
+        .star {
+            color: #facc15;
+        }
+
+        .location {
+            color: #94a3b8;
+            font-size: 9px;
+            margin: 0;
+        }
+
+        .price-section {
+            border-top: 1px solid #29364a;
+            margin-top: 8px;
+            padding-top: 8px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .starting {
+            color: #94a3b8;
+            font-size: 9px;
+            margin: 0;
+        }
+
+        .price {
+            color: white;
+            font-size: 13px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .explore-button {
+            background-color: #16a34a;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 7px 15px;
+            font-family: "Poppins", sans-serif;
+            font-size: 10px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .explore-button:hover {
+            background-color: #15803d;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+
+        <div class="information">
+
+            <p class="info1">DISCOVER THE WORLD</p>
+
+            <div class="heading">
+
+                <p class="info2">Explore Popular Destinations</p>
+
+                <button class="view-button">
+                    View All Destinations
+                </button>
+
+            </div>
+
+            <p class="info3">
+                Find your next adventure and explore breathtaking places around the world.
+            </p>
+
+        </div>
+
+
+
+        <div class="categories">
+
+            <button class="category active">All Destinations</button>
+
+            <button class="category">Mountains</button>
+
+            <button class="category">Beaches</button>
+
+            <button class="category">Cities</button>
+
+            <button class="category">Adventure</button>
+
+        </div>
+
+
+
+        <div class="destination-grid">
+
+
+            <!-- Bali -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Bali">
+
+                <div class="card-content">
+
+                    <div class="card-heading">
+                        <h3>Bali</h3>
+                        <span class="rating"><span class="star">★</span> 4.8</span>
+                    </div>
+
+                    <p class="location">⌖ Indonesia</p>
+
+                    <div class="price-section">
+
+                        <div>
+                            <p class="starting">Starting from</p>
+                            <p class="price">₹24,999</p>
+                        </div>
+
+                        <button class="explore-button">Explore</button>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600" alt="Manali">
+
+                <div class="card-content">
+
+                    <div class="card-heading">
+                        <h3>Manali</h3>
+                        <span class="rating"><span class="star">★</span> 4.7</span>
+                    </div>
+
+                    <p class="location">⌖ India</p>
+
+                    <div class="price-section">
+
+                        <div>
+                            <p class="starting">Starting from</p>
+                            <p class="price">₹12,999</p>
+                        </div>
+
+                        <button class="explore-button">Explore</button>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+
+                <div class="card-content">
+
+                    <div class="card-heading">
+                        <h3>Dubai</h3>
+                        <span class="rating"><span class="star">★</span> 4.9</span>
+                    </div>
+
+                    <p class="location">⌖ UAE</p>
+
+                    <div class="price-section">
+
+                        <div>
+                            <p class="starting">Starting from</p>
+                            <p class="price">₹39,999</p>
+                        </div>
+
+                        <button class="explore-button">Explore</button>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600" alt="Phuket">
+
+                <div class="card-content">
+
+                    <div class="card-heading">
+                        <h3>Phuket</h3>
+                        <span class="rating"><span class="star">★</span> 4.6</span>
+                    </div>
+
+                    <p class="location">⌖ Thailand</p>
+
+                    <div class="price-section">
+
+                        <div>
+                            <p class="starting">Starting from</p>
+                            <p class="price">₹22,999</p>
+                        </div>
+
+                        <button class="explore-button">Explore</button>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=600" alt="Interlaken">
+
+                <div class="card-content">
+
+                    <div class="card-heading">
+                        <h3>Interlaken</h3>
+                        <span class="rating"><span class="star">★</span> 4.9</span>
+                    </div>
+
+                    <p class="location">⌖ Switzerland</p>
+
+                    <div class="price-section">
+
+                        <div>
+                            <p class="starting">Starting from</p>
+                            <p class="price">₹89,999</p>
+                        </div>
+
+                        <button class="explore-button">Explore</button>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600" alt="Kyoto">
+
+                <div class="card-content">
+
+                    <div class="card-heading">
+                        <h3>Kyoto</h3>
+                        <span class="rating"><span class="star">★</span> 4.8</span>
+                    </div>
+
+                    <p class="location">⌖ Japan</p>
+
+                    <div class="price-section">
+
+                        <div>
+                            <p class="starting">Starting from</p>
+                            <p class="price">₹64,999</p>
+                        </div>
+
+                        <button class="explore-button">Explore</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
